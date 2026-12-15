@@ -2,7 +2,7 @@ package fuzs.universalbonemeal.common.data.tags;
 
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
-import fuzs.universalbonemeal.common.init.ModRegistry;
+import fuzs.universalbonemeal.common.init.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.references.BlockItemIds;
@@ -16,7 +16,7 @@ public class ModBlockTagsProvider extends AbstractTagsProvider<Block> {
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
-        this.tag(ModRegistry.FERTILIZER_RESISTANT_PLANTS_BLOCK_TAG)
+        this.tag(ModTags.Blocks.FERTILIZER_RESISTANT_PLANTS_BLOCK_TAG)
                 .add(BlockItemIds.WITHER_ROSE.block(), BlockItemIds.TORCHFLOWER.block());
     }
 }

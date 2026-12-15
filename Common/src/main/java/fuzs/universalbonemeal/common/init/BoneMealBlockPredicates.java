@@ -31,7 +31,7 @@ public class BoneMealBlockPredicates {
     public static final ResourceKey<BlockPredicate> NEIGHBOR_CONVERSION = register("neighbor_conversion");
 
     private static ResourceKey<BlockPredicate> register(String path) {
-        return ModRegistry.REGISTRIES.makeResourceKey(ModRegistry.PREDICATE_REGISTRY_KEY, path);
+        return ModRegistry.REGISTRIES.key(ModRegistry.PREDICATE_REGISTRY_KEY, path);
     }
 
     public static void bootstrap(BootstrapContext<BlockPredicate> context) {

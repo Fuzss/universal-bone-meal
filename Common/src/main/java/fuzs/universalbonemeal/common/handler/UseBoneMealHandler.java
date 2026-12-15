@@ -5,6 +5,7 @@ import fuzs.puzzleslib.common.api.event.v1.core.EventResult;
 import fuzs.puzzleslib.common.api.network.v4.MessageSender;
 import fuzs.puzzleslib.common.api.network.v4.PlayerSet;
 import fuzs.universalbonemeal.common.init.ModRegistry;
+import fuzs.universalbonemeal.common.init.ModTags;
 import fuzs.universalbonemeal.common.network.ClientboundGrowthParticlesMessage;
 import fuzs.universalbonemeal.common.world.level.block.bonemeal.Bonemealable;
 import net.minecraft.core.BlockPos;
@@ -20,7 +21,7 @@ import java.util.function.Function;
 public class UseBoneMealHandler {
 
     public static EventResult onUseBoneMeal(Level level, BlockPos pos, BlockState state, ItemStack item) {
-        if (state.is(ModRegistry.FERTILIZER_RESISTANT_PLANTS_BLOCK_TAG)) {
+        if (state.is(ModTags.Blocks.FERTILIZER_RESISTANT_PLANTS_BLOCK_TAG)) {
             return EventResult.DENY;
         }
 

@@ -36,7 +36,7 @@ public class CoralPlacedFeatures {
                     BlockPredicate.matchesBlocks(Direction.UP, Blocks.WATER))));
 
     private static ResourceKey<PlacedFeature> register(String path) {
-        return ModRegistry.REGISTRIES.makeResourceKey(Registries.PLACED_FEATURE, path);
+        return ModRegistry.REGISTRIES.key(Registries.PLACED_FEATURE, path);
     }
 
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {

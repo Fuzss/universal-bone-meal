@@ -21,7 +21,7 @@ import java.util.concurrent.CompletableFuture;
 public class ModDataMapProvider extends DataMapProvider {
 
     public ModDataMapProvider(DataProviderContext context) {
-        this(context.getPackOutput(), context.getWorldRegistries());
+        this(context.getPackOutput(), context.getRegistries());
     }
 
     public ModDataMapProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> lookupProvider) {

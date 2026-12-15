@@ -57,7 +57,7 @@ public class BoneMealBehaviors {
                     .add(Blocks.DEAD_BUSH.defaultBlockState(), 1)));
 
     private static ResourceKey<BoneMealBehavior> register(String path) {
-        return ModRegistry.REGISTRIES.makeResourceKey(BoneMealBehavior.REGISTRY_KEY, path);
+        return ModRegistry.REGISTRIES.key(BoneMealBehavior.REGISTRY_KEY, path);
     }
 
     public static void bootstrap(BootstrapContext<BoneMealBehavior> context) {
